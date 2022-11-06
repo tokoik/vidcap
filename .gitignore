@@ -55,6 +55,7 @@ Thumbs.db
 *.tmp
 *.swp
 *.aps
+c_cpp_properties.json
 imgui.ini
 initial.json
 /libs
